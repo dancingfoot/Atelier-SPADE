@@ -1,0 +1,6 @@
+{
+  "name": "Atelier SPADE",
+  "description": "Interactive semantic drawing kiosk, real-time wall TV frame display, and optimized SPADE inference server kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
